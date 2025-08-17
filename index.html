@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gabriel - Portafolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Montserrat:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="container">
+      <div class="navbar-brand">Gabriel Ducasse</div>
+      <div class="mobile-toggle"><i class="fas fa-bars"></i></div>
+      <ul class="navbar-menu">
+        <li><a href="#inicio" class="navbar-link">Inicio</a></li>
+        <li><a href="#sobre-mi" class="navbar-link">Sobre mí</a></li>
+        <li><a href="#skills" class="navbar-link">Skills</a></li>
+        <li><a href="#proyectos" class="navbar-link">Proyectos</a></li>
+        <li><a href="#contacto" class="navbar-link">Contacto</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <section id="inicio" class="hero-section" data-aos="fade-up">
+    <div class="container">
+      <h1>¡Hola! Soy <span class="highlight">Gabriel</span></h1>
+      <p>Pequeño desarrollador generalizado en varias areas, pero me encanta la Cyberseguridad y Linux.</p>
+      <a href="#contacto" class="btn btn-primary">Contáctame</a>
+    </div>
+  </section>
+
+  <section id="sobre-mi" class="about-section" data-aos="fade-up">
+    <div class="container">
+      <h2>Sobre mí</h2>
+      <p>Soy desarrollador general con experiencia en frontend y backend. Me encanta aprender nuevas tecnologías y trabajar en equipo.</p>
+    </div>
+  </section>
+
+  <section id="skills" class="skills-section" data-aos="fade-up">
+    <div class="container">
+      <h2>Skills</h2>
+      <div class="skills-container">
+        <div class="skills-category">
+          <h3><i class="fas fa-code"></i> Frontend</h3>
+          <div class="skills-list">
+            <div class="skill-item">
+              <div class="skill-name">HTML <span>95%</span></div>
+              <div class="skill-bar"><div class="skill-level" style="width:95%"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-name">CSS <span>90%</span></div>
+              <div class="skill-bar"><div class="skill-level" style="width:90%"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-name">JavaScript <span>85%</span></div>
+              <div class="skill-bar"><div class="skill-level" style="width:85%"></div></div>
+            </div>
+          </div>
+        </div>
+        <div class="skills-category">
+          <h3><i class="fas fa-server"></i> Backend</h3>
+          <div class="skills-list">
+            <div class="skill-item">
+              <div class="skill-name">Node.js <span>80%</span></div>
+              <div class="skill-bar"><div class="skill-level" style="width:80%"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-name">PHP <span>70%</span></div>
+              <div class="skill-bar"><div class="skill-level" style="width:70%"></div></div>
+            </div>
+          </div>
+        </div>
+        <div class="skills-category">
+          <h3><i class="fas fa-database"></i> Bases de datos</h3>
+          <div class="skills-list">
+            <div class="skill-item">
+              <div class="skill-name">MySQL <span>75%</span></div>
+              <div class="skill-bar"><div class="skill-level" style="width:75%"></div></div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-name">MongoDB <span>65%</span></div>
+              <div class="skill-bar"><div class="skill-level" style="width:65%"></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="proyectos" class="projects-section" data-aos="fade-up">
+    <div class="container">
+      <h2>Proyectos</h2>
+      <div class="projects-list">
+        <div class="project-card">
+          <h3>Proyecto 1</h3>
+          <p>Descripción breve del proyecto 1.</p>
+        </div>
+        <div class="project-card">
+          <h3>Proyecto 2</h3>
+          <p>Descripción breve del proyecto 2.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contacto" class="contact-section" data-aos="fade-up">
+    <div class="container">
+      <h2>Contacto</h2>
+      <form id="contactForm">
+        <div class="form-group">
+          <label for="name">Nombre</label>
+          <input type="text" id="name" required>
+        </div>
+        <div class="form-group">
+          <label for="email">Correo</label>
+          <input type="email" id="email" required>
+        </div>
+        <div class="form-group">
+          <label for="message">Mensaje</label>
+          <textarea id="message" rows="4" required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary"><i class="fas fa-paper-plane"></i> Enviar</button>
+      </form>
+    </div>
+  </section>
+
+  <footer class="footer-section">
+    <div class="container">
+      <p>&copy; 2025 Diriak. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <button class="back-to-top"><i class="fas fa-arrow-up"></i></button>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
